@@ -1,0 +1,45 @@
+{
+  "doc_id": "19980106-03-003",
+  "n_sent": 28,
+  "n_par": 7,
+  "s3_chunks": 4,
+  "s5_chunks": 8,
+  "threshold": 0.4708,
+  "paragraph_boundaries": [
+    0,
+    1,
+    6,
+    9,
+    13,
+    20
+  ],
+  "s3_cuts": [
+    6,
+    13,
+    20
+  ],
+  "s5_cuts": [
+    6,
+    9,
+    12,
+    16,
+    19,
+    22,
+    25
+  ],
+  "sim_mean": 0.4841,
+  "sim_max": 0.6922,
+  "sim_argmax": 24,
+  "tfidf_peak_idx": 14,
+  "tfidf_peak_val": 0.2908,
+  "sim_at_tfidf_peak": 0.6488,
+  "sims_at_s5_cuts": [
+    0.4504,
+    0.3635,
+    0.4562,
+    0.4318,
+    0.4286,
+    0.4084,
+    0.4533
+  ]
+}
