@@ -1,0 +1,7 @@
+# CPU 版 torch 需从专用源安装：
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0
+torch==2.15.0
+transformers==5.24.1
+numpy==2.5.5
+scikit-learn==1.9.1
+matplotlib==3.11.2

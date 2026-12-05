@@ -1,0 +1,46 @@
+{
+  "corpus": "人民日报标注语料库 1998 (PFR, 北大计算语言学研究所)",
+  "seed": 20261202,
+  "raw_docs": {
+    "jan": 3148,
+    "feb": 2626
+  },
+  "qualified_docs": {
+    "jan": 644,
+    "feb": 661
+  },
+  "filters": {
+    "par": [
+      3,
+      30
+    ],
+    "char": [
+      800,
+      2500
+    ],
+    "par_len_min": 30,
+    "sent_min": 6
+  },
+  "documents_jan": {
+    "n_docs": 200,
+    "char_mean": 1282.3,
+    "sent_mean": 31.1,
+    "par_mean": 10.8,
+    "sent_len_mean": 43.6
+  },
+  "train_articles": {
+    "n_docs": 300,
+    "char_mean": 1300.7,
+    "sent_mean": 30.7,
+    "par_mean": 11.3,
+    "sent_len_mean": 44.5
+  },
+  "documents_feb": {
+    "n_docs": 100,
+    "char_mean": 1298.7,
+    "sent_mean": 31.3,
+    "par_mean": 10.7,
+    "sent_len_mean": 44.4
+  },
+  "overlap_train_main": 0
+}
