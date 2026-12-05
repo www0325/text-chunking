@@ -1,0 +1,15 @@
+natural=200 stitched=60 which=both
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 16644.99it/s]
+sentence embeddings: natural 81s / stitched 67s
+semantic threshold (P25 of natural adj-cos) = 0.4708
+[natural] S1_fixed: R@1=0.7275 R@3=0.8625 MRR=0.7938 dmg=0.1225 chunks=899 t=43.38s
+[natural] S2_sentence: R@1=0.8075 R@3=0.98 MRR=0.8879 dmg=0.0 chunks=985 t=45.53s
+[natural] S3_paragraph: R@1=0.87 R@3=0.985 MRR=0.9261 dmg=0.0 chunks=1107 t=63.48s
+[natural] S4_texttiling: R@1=0.855 R@3=0.985 MRR=0.9181 dmg=0.0 chunks=1007 t=61.07s
+[natural] S5_semantic: R@1=0.8575 R@3=0.995 MRR=0.9227 dmg=0.0 chunks=1109 t=59.74s
+[stitched] S1_fixed: R@1=0.725 R@3=0.8083 MRR=0.7725 dmg=0.1583 chunks=770 t=31.77s
+[stitched] S2_sentence: R@1=0.8 R@3=0.9667 MRR=0.8749 dmg=0.0 chunks=854 t=37.18s
+[stitched] S3_paragraph: R@1=0.8417 R@3=0.9667 MRR=0.9045 dmg=0.0 chunks=952 t=64.27s
+[stitched] S4_texttiling: R@1=0.8333 R@3=0.9667 MRR=0.9033 dmg=0.0 chunks=830 t=106.87s
+[stitched] S5_semantic: R@1=0.8583 R@3=0.9833 MRR=0.9208 dmg=0.0 chunks=974 t=117.95s
+DONE -> runs/retrieval_results.json

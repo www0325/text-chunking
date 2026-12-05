@@ -1,0 +1,8 @@
+{
+  "note": "首次运行（无向量缓存）实测：切分 + 块编码 + 评测，2 线程 CPU，单位秒",
+  "source": "runs/retrieval.log 首次运行日志",
+  "natural": {"S1_fixed": 43.38, "S2_sentence": 45.53, "S3_paragraph": 63.48,
+              "S4_texttiling": 61.07, "S5_semantic": 59.74},
+  "stitched": {"S1_fixed": 31.77, "S2_sentence": 37.18, "S3_paragraph": 64.27,
+               "S4_texttiling": 106.87, "S5_semantic": 117.95}
+}

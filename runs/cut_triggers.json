@@ -1,0 +1,16 @@
+{
+  "S5": {
+    "total_cuts": 909,
+    "triggered": 569,
+    "triggered_share": 0.626,
+    "inside_par": 343,
+    "inside_par_share_of_triggered": 0.6028
+  },
+  "S4": {
+    "total_cuts": 807,
+    "triggered": 326,
+    "triggered_share": 0.404,
+    "inside_par": 206,
+    "inside_par_share_of_triggered": 0.6319
+  }
+}
